@@ -7,6 +7,7 @@
 | Karlien De Temmerman (corresponding author) | [0009-0005-3224-109X](https://orcid.org/0009-0005-3224-109X) | Linköping University, Department of Behavioural Sciences and Learning |
 | Marta Topor | [0000-0003-3761-392X](https://orcid.org/0000-0003-3761-392X) | Linköping University, Department of Behavioural Sciences and Learning |
 | Erik Marsja | [0000-0002-2379-9201](https://orcid.org/0000-0002-2379-9201) | Linköping University, Department of Behavioural Sciences and Learning |
+| Isabelle Teglund | [0009-0004-2628-5435](https://orcid.org/0009-0004-2628-5435) | Linköping University, Department of Behavioural Sciences and Learning |
 | Leire Martin | [0009-0002-0975-6974](https://orcid.org/0009-0002-0975-6974) | Universitat Oberta de Catalunya |
 | Carine Signoret | [0000-0001-8903-7931](https://orcid.org/0000-0001-8903-7931) | Linköping University, Department of Behavioural Sciences and Learning |
 
