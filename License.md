@@ -7,8 +7,12 @@ Isabelle Teglund, Leire Martin and Carine Signoret
 Attribution 4.0 International licence (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
 
-**Code** (e.g. .R and .Rmd files) is licensed under the MIT License:
+**Our own analysis code** is licensed under the MIT License:
 https://opensource.org/license/mit
+
+Extraction scripts (.rxs.Rmd) are generated with the R package metabefor.
+Any code that comes from the package remains under the package's own licence.
+Our extracted data in these files is CC BY 4.0.
 
 ## Exceptions
 
