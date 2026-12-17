@@ -1,0 +1,17 @@
+﻿term,definition
+Study level,A variable recorded once per study.
+ES level,"Effect-size level: one effect size per contrast x arm, nested within an outcome, which is nested within a study."
+t0,Pre-test timepoint.
+t1,Immediate post-test timepoint.
+t2,Retention timepoint.
+Contrast,"The pair of timepoints an effect size compares: t0-t1, t1-t2, or t0-t2."
+Arm,"Intervention (within), Control (within), or Between-group. Single-arm studies use Intervention (within)."
+Clustering entity,"An entity (a 'list') that groups closely-related leaf entities and can be repeated; here, `outcome` and `effectSize`."
+Worst-domain rule,The overall risk-of-bias rating equals the most severe single-domain rating.
+RoB,Risk of Bias
+y,yes
+py,probably yes
+n,no
+pn,probably no
+NA,not applicable
+NI,no information
